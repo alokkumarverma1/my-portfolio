@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700;800&display=swap');
+.hero{
+   background: linear-gradient(to right,rgba(6, 5, 5, 0.954),rgba(0, 0, 0, 0.534), rgb(163, 158, 158));
+   background-clip: text;
+   color: transparent;
+}
+.hero-shape{
+   background-color: linear-gradient(to right,rgba(6, 5, 5, 0.954),rgba(0, 0, 0, 0.534), rgb(163, 158, 158));
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+.hero-text{
+    font-family: 'Anton', sans-serif;
+    font-size: 5rem;
+    font-weight: bold;
+}
