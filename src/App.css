@@ -15,3 +15,18 @@
     font-size: 5rem;
     font-weight: bold;
 }
+
+.tech-area{
+   overflow:auto;
+   scrollbar-width: none;
+
+}
+
+.project-button:hover{
+background-color:white;
+}
+
+.education{
+   overflow:auto;
+   scrollbar-width: none;
+}
